@@ -5,7 +5,7 @@
 - [[Risklist]]
 
 #### Testing
-- [[Testspecifikation]]
+- [[Testspecification]]
 
 #### Sprint Backlogs
 - [[Iteration 1|Iteration-1]]
