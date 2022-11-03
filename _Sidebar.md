@@ -5,11 +5,11 @@
 - [Risklist](/Docs/Risklist)
 
 #### Testing
-- [Testspecifikation](Testning/Testspecifikation)
+- [Testspecifikation](Testing/Testspecifikation)
 
 #### Sprint Backlogs
 - [Iteration 1](/Sprints/Iteration 1)
 - [Iteration 2](/Sprints/Iteration 2)
 
 ### Application
-- [Sourcecode](Sourcecode)
+- [Sourcecode](/Docs/Sourcecode)
