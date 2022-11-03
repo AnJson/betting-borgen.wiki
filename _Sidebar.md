@@ -1,15 +1,15 @@
 #### Docs
 - [[Vision]]
-- [Architecture and systemdesign](/Docs/Design)
-- [Requirements](/Docs/Requirements)
-- [Risklist](/Docs/Risklist)
+- [[Architecture and systemdesign|Design]]
+- [[Requirements]]
+- [[Risklist]]
 
 #### Testing
-- [Testspecifikation](/Testing/Testspecifikation)
+- [[Testspecifikation]]
 
 #### Sprint Backlogs
-- [Iteration 1](/Sprints/Iteration-1)
-- [Iteration 2](/Sprints/Iteration-2)
+- [[Iteration 1|Iteration-1]]
+- [[Iteration 2|Iteration-2]]
 
 ### Application
-- [Sourcecode](/Docs/Sourcecode)
+- [[Sourcecode]]
