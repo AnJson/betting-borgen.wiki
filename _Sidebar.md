@@ -1,5 +1,5 @@
 #### Docs
-- [Vision](/Docs/Vision)
+- [[Vision|/Docs/Vision]]
 - [Architecture and systemdesign](/Docs/Design)
 - [Requirements](/Docs/Requirements)
 - [Risklist](/Docs/Risklist)
