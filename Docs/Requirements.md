@@ -61,7 +61,7 @@ Noteworthy explanations..
 
 - Users details(name, email etc) must be stored encrypted in db.
 
-- Inform user that nsme and email is stored in database.
+- Inform user that name and email is stored in database.
 
 - User can delete its account and all user-information with it.
 
