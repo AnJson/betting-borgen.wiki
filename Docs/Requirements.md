@@ -13,7 +13,11 @@ Noteworthy explanations..
 
 - Be a SPA ...
 
-- Code should follow clean-code standard ...
+- Code should follow Clean-code standard ...
+
+- Should fetch results from API to automatically update betting-scores and results in db.
+
+(In MVP-version this is done manually)!
 
 ## 3. Non-functional organizational requirements
 
