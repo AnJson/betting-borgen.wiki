@@ -27,6 +27,10 @@ You can see the standings in your betting-groups.
 
 You can search for betting-groups by name.
 
+Games and results are fetched from api to automatically generate games-db and update results as well as users score.
+
+(In MVP-version games are added and updated manually as well as the user scores via an admin-interface)
+
 ### Technology 
 
 | Tech       |
